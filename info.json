@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d02a2d92a9d7c6e09267552211ad1c4e1c14a93f",
+    "author": "Carl Boettiger <cboettig@gmail.com>",
+    "time": "2026-12-29T19:42:34Z",
+    "files": 8,
+    "merge": true,
+    "message": "Merge pull request #272 from ropensci/molecular-symbols\n\nRetain symbols of DNA and RNA and protein states"
+  },
+  "repo": "https://github.com/ropensci/RNeXML",
+  "pkg": "RNeXML",
+  "time": "2026-12-29T20:38:38Z"
+}
